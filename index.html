@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mochammad Haidar Fahriansyah — Portfolio 2026</title>
+    <meta name="description" content="Portofolio Mochammad Haidar Fahriansyah — 3D Artist, UI/UX Designer, dan Motion Designer asal Surabaya. Karya 3D modeling, desain aplikasi mobile, dan motion graphics.">
+    <meta name="author" content="Mochammad Haidar Fahriansyah">
+    <meta name="keywords" content="Mochammad Haidar Fahriansyah, portofolio, 3D artist, Blender, UI UX designer, Figma, motion graphics, After Effects, Surabaya, ITS">
+    <meta name="theme-color" content="#0B0F19">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://USERNAME.github.io/REPO/">
+
+    <!-- GANTI "USERNAME" dan "REPO" di seluruh file ini setelah repo GitHub dibuat (lihat README). -->
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Haidar — Portfolio 2026">
+    <meta property="og:title" content="Mochammad Haidar Fahriansyah — Portfolio 2026">
+    <meta property="og:description" content="3D Artist, UI/UX Designer, dan Motion Designer asal Surabaya. Lihat karya 3D modeling, desain aplikasi mobile, dan motion graphics.">
+    <meta property="og:url" content="https://USERNAME.github.io/REPO/">
+    <meta property="og:image" content="https://USERNAME.github.io/REPO/assets/img/og-image.jpg">
+    <meta property="og:image:alt" content="Portofolio Mochammad Haidar Fahriansyah — 3D Artist, UI/UX Designer, Motion Designer">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="id_ID">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mochammad Haidar Fahriansyah — Portfolio 2026">
+    <meta name="twitter:description" content="3D Artist, UI/UX Designer, dan Motion Designer asal Surabaya.">
+    <meta name="twitter:image" content="https://USERNAME.github.io/REPO/assets/img/og-image.jpg">
+
+    <!-- Favicon & Manifest -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Preload foto hero (LCP) -->
+    <link rel="preload" as="image" href="assets/img/fotorian.jpeg">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mochammad Haidar Fahriansyah",
+      "jobTitle": "3D Artist, UI/UX Designer, Motion Designer",
+      "description": "Visual creator yang berfokus pada 3D modeling, UI/UX design, motion graphics, dan video editing.",
+      "url": "https://USERNAME.github.io/REPO/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Surabaya",
+        "addressCountry": "ID"
+      },
+      "sameAs": [
+        "https://instagram.com",
+        "https://linkedin.com",
+        "https://behance.net",
+        "https://github.com/USERNAME"
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B0F19',
+                            slate: '#1E293B',
+                            card: '#161F33',
+                            accent: '#5F62EE',
+                            amber: '#F59E0B',
+                            cream: '#F8F6F0',
+                            creamDark: '#E5E2D9',
+                            muted: '#94A3B8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Bebas Neue"', 'cursive'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Custom Typography & Editorial Effects */
+        .text-outline {
+            -webkit-text-stroke: 1.5px rgba(248, 246, 240, 0.25);
+            color: transparent;
+        }
+        .text-outline-dark {
+            -webkit-text-stroke: 1.5px #1E293B;
+            color: transparent;
+        }
+        .bg-paper-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0B0F19;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-light {
+            background: rgba(248, 246, 240, 0.95);
+            backdrop-filter: blur(8px);
+        }
+        /* Offset anchor targets so the fixed navbar doesn't cover section headers */
+        section[id] {
+            scroll-margin-top: 5rem;
+        }
+        /* Custom Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .animate-float, .animate-pulse, .animate-float * {
+                animation: none !important;
+            }
+            html { scroll-behavior: auto; }
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-accent selection:text-white custom-scrollbar overflow-x-hidden">
+
+    <!-- Skip Link (aksesibilitas keyboard) -->
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-lg focus:bg-brand-accent focus:text-white focus:text-sm focus:font-bold focus:shadow-xl">
+        Lewati ke konten utama
+    </a>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-brand-accent text-white px-5 py-3 rounded-xl shadow-2xl flex items-center space-x-3 pointer-events-none" role="status" aria-live="polite">
+        <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+        <span id="toast-message" class="text-sm font-semibold">Message sent!</span>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="fixed top-0 left-0 w-full z-40 bg-brand-dark/80 backdrop-blur-md border-b border-white/5 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#hero" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-accent to-amber-400 flex items-center justify-center font-display text-xl font-bold text-white shadow-lg group-hover:scale-105 transition-transform">
+                    MH
+                </div>
+                <div>
+                    <span class="block font-bold text-sm tracking-wide text-white group-hover:text-brand-cream transition-colors whitespace-nowrap">HAIDAR</span>
+                    <span class="block text-[10px] text-brand-muted tracking-widest uppercase whitespace-nowrap">Portfolio 2026</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-0.5 xl:gap-1 bg-slate-900/80 p-1.5 rounded-full border border-white/10" aria-label="Navigasi utama">
+                <a href="#hero" class="px-3 xl:px-4 py-2 rounded-full text-xs font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition-all flex items-center space-x-1 whitespace-nowrap">
+                    <span class="text-indigo-300 font-mono text-[10px]">01</span> <span>Home</span>
+                </a>
+                <a href="#about" class="px-3 xl:px-4 py-2 rounded-full text-xs font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition-all flex items-center space-x-1 whitespace-nowrap">
+                    <span class="text-indigo-300 font-mono text-[10px]">02</span> <span>About</span>
+                </a>
+                <a href="#experience" class="px-3 xl:px-4 py-2 rounded-full text-xs font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition-all flex items-center space-x-1 whitespace-nowrap">
+                    <span class="text-indigo-300 font-mono text-[10px]">03</span> <span>Edu &amp; Exp</span>
+                </a>
+                <a href="#toolkit" class="px-3 xl:px-4 py-2 rounded-full text-xs font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition-all flex items-center space-x-1 whitespace-nowrap">
+                    <span class="text-indigo-300 font-mono text-[10px]">04</span> <span>Toolkit</span>
+                </a>
+                <a href="#works" class="px-3 xl:px-4 py-2 rounded-full text-xs font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition-all flex items-center space-x-1 whitespace-nowrap">
+                    <span class="text-indigo-300 font-mono text-[10px]">05</span> <span>Works</span>
+                </a>
+                <a href="#contact" class="px-3 xl:px-4 py-2 rounded-full text-xs font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition-all flex items-center space-x-1 whitespace-nowrap">
+                    <span class="text-indigo-300 font-mono text-[10px]">06</span> <span>Contact</span>
+                </a>
+            </nav>
+
+            <!-- CTA Action -->
+            <div class="hidden xl:flex items-center space-x-3">
+                <a href="#contact" class="px-5 py-2.5 rounded-xl bg-brand-cream text-brand-dark hover:bg-white text-xs font-bold transition-all shadow-md flex items-center space-x-2 transform hover:-translate-y-0.5 whitespace-nowrap">
+                    <span>Let's Talk</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" class="lg:hidden text-slate-300 hover:text-white p-2" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <nav id="mobile-menu" class="hidden lg:hidden bg-brand-slate border-b border-white/10 px-6 py-6 space-y-3" aria-label="Navigasi mobile">
+            <a href="#hero" class="mobile-link block text-sm font-semibold text-slate-200 hover:text-brand-accent py-2 border-b border-slate-700/50">01. Home</a>
+            <a href="#about" class="mobile-link block text-sm font-semibold text-slate-200 hover:text-brand-accent py-2 border-b border-slate-700/50">02. About Me</a>
+            <a href="#experience" class="mobile-link block text-sm font-semibold text-slate-200 hover:text-brand-accent py-2 border-b border-slate-700/50">03. Education &amp; Work</a>
+            <a href="#toolkit" class="mobile-link block text-sm font-semibold text-slate-200 hover:text-brand-accent py-2 border-b border-slate-700/50">04. Creative Toolkit</a>
+            <a href="#works" class="mobile-link block text-sm font-semibold text-slate-200 hover:text-brand-accent py-2 border-b border-slate-700/50">05. Selected Works</a>
+            <a href="#contact" class="mobile-link block text-sm font-semibold text-slate-200 hover:text-brand-accent py-2">06. Contact</a>
+        </nav>
+    </header>
+
+    <main id="main">
+    <!-- SECTION 01: HERO SECTION -->
+    <section id="hero" class="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden bg-paper-pattern border-b border-white/5 min-h-[90vh] flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+
+            <!-- Top Tagline & Year Tag -->
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-6 border-b border-white/10 pb-4">
+                <div class="flex items-center space-x-3">
+                    <span class="px-3 py-1 rounded-full bg-brand-accent/20 text-indigo-200 text-xs font-mono font-bold tracking-wider uppercase border border-brand-accent/30">
+                        CREATIVE EDITION 2026
+                    </span>
+                    <span class="text-xs text-brand-muted font-mono flex items-center space-x-1">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>Available for Hire &amp; Projects</span>
+                    </span>
+                </div>
+                <div class="text-xs font-mono text-slate-400">
+                    SURABAYA, INDONESIA
+                </div>
+            </div>
+
+            <!-- Giant Typography Overlay Container -->
+            <div class="relative py-8 md:py-12">
+                <!-- GIANT TEXT BACKDROP -->
+                <h1 class="font-display text-[17vw] leading-none tracking-tight text-center select-none uppercase text-white/5 absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 pointer-events-none whitespace-nowrap z-0">
+                    PORTFOLIO
+                </h1>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+
+                    <!-- Left Hero Content -->
+                    <div class="lg:col-span-7 space-y-6 text-left">
+                        <div class="inline-flex items-center space-x-2 text-brand-amber font-serif italic text-lg sm:text-xl">
+                            <span>Greetings &amp; Welcome!</span>
+                        </div>
+
+                        <h2 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.15]">
+                            Mochammad Haidar <br>
+                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-cream via-amber-200 to-brand-accent">
+                                Fahriansyah
+                            </span>
+                        </h2>
+
+                        <!-- Role Badge Pills -->
+                        <div class="flex flex-wrap gap-2 pt-1">
+                            <span class="px-4 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-slate-200 text-xs font-semibold shadow-sm flex items-center space-x-2">
+                                <i data-lucide="box" class="w-3.5 h-3.5 text-brand-accent"></i>
+                                <span>3D Artist</span>
+                            </span>
+                            <span class="px-4 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-slate-200 text-xs font-semibold shadow-sm flex items-center space-x-2">
+                                <i data-lucide="layout" class="w-3.5 h-3.5 text-amber-400"></i>
+                                <span>UI/UX Designer</span>
+                            </span>
+                            <span class="px-4 py-1.5 rounded-full bg-slate-800/80 border border-slate-700 text-slate-200 text-xs font-semibold shadow-sm flex items-center space-x-2">
+                                <i data-lucide="video" class="w-3.5 h-3.5 text-emerald-400"></i>
+                                <span>Motion Designer</span>
+                            </span>
+                        </div>
+
+                        <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl font-light">
+                            Creating authentic 3D characters, high-impact motion graphics, and user-centric digital mobile experiences. Combining technical precision with creative visual storytelling.
+                        </p>
+
+                        <!-- Action Buttons & Quick Stats -->
+                        <div class="pt-4 flex flex-wrap items-center gap-4">
+                            <a href="#works" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-brand-accent to-indigo-600 text-white font-bold text-sm hover:opacity-95 transition-all shadow-lg shadow-indigo-500/25 flex items-center space-x-3 group">
+                                <span>Explore Selected Works</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+
+                            <a href="#about" class="px-6 py-3.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-200 font-semibold text-sm border border-slate-700 transition-all flex items-center space-x-2">
+                                <i data-lucide="user" class="w-4 h-4 text-brand-muted"></i>
+                                <span>About Haidar</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Profile Visual Card -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-full max-w-sm">
+                            <!-- Glowing Aura -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-brand-accent via-amber-500 to-indigo-500 rounded-3xl blur-xl opacity-30 animate-pulse"></div>
+
+                            <!-- Main Visual Frame -->
+                            <div class="relative rounded-3xl bg-slate-900 border border-white/15 overflow-hidden p-4 shadow-2xl">
+                                <!-- Editorial Top Badge -->
+                                <div class="flex justify-between items-center mb-3 px-2">
+                                    <span class="font-mono text-[11px] text-brand-muted">SECTION / 01</span>
+                                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[10px] font-bold border border-emerald-500/20 whitespace-nowrap">SMKN 10 SURABAYA</span>
+                                </div>
+
+                                <!-- Photo Frame Placeholder (ganti src dengan foto Anda) -->
+                                <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-slate-800 flex items-center justify-center group">
+                                    <img src="assets/img/fotorian.jpeg"
+                                         alt="Mochammad Haidar Fahriansyah"
+                                         loading="eager"
+                                         fetchpriority="high"
+                                         decoding="async"
+                                         class="absolute left-[-5%] top-[-25%] w-[135%] h-[135%] max-w-none object-cover object-[35%_center] group-hover:scale-105 transition-transform duration-500"
+                                         onerror="this.src='https://placehold.co/400x500/1e293b/ffffff?text=Haidar+Fahriansyah'">
+
+                                    <!-- Overlay Gradient & Badge -->
+                                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+
+                                    <div class="absolute bottom-4 left-4 right-4 text-left p-3 rounded-xl bg-slate-900/90 backdrop-blur-md border border-white/10">
+                                        <div class="font-bold text-white text-sm">Mochammad Haidar F.</div>
+                                        <div class="text-xs text-brand-muted flex items-center space-x-2 mt-0.5">
+                                            <span>SMKN 10 &amp; ITS Student</span>
+                                            <span>•</span>
+                                            <span class="text-amber-400 font-semibold">Creator</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Bottom Quick Stats Bar -->
+                                <div class="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-white/10 text-center font-mono">
+                                    <div class="bg-slate-800/50 p-2 rounded-xl">
+                                        <div class="text-lg font-bold text-white">15+</div>
+                                        <div class="text-[10px] text-brand-muted uppercase">Projects</div>
+                                    </div>
+                                    <div class="bg-slate-800/50 p-2 rounded-xl">
+                                        <div class="text-lg font-bold text-indigo-300">3D</div>
+                                        <div class="text-[10px] text-brand-muted uppercase">Blender</div>
+                                    </div>
+                                    <div class="bg-slate-800/50 p-2 rounded-xl">
+                                        <div class="text-lg font-bold text-amber-400">UI/UX</div>
+                                        <div class="text-[10px] text-brand-muted uppercase">Figma</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 02: TABLE OF CONTENTS & ABOUT ME -->
+    <section id="about" class="py-20 bg-slate-900 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Header Tag -->
+            <div class="flex items-center space-x-3 mb-10">
+                <span class="font-mono text-3xl font-extrabold text-brand-accent">02</span>
+                <div class="h-4 w-px bg-slate-700"></div>
+                <span class="text-xs font-bold font-mono tracking-widest text-brand-muted uppercase">Table of Contents &amp; Overview</span>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8">
+
+                <!-- Table of Contents Cards -->
+                <div class="lg:col-span-5 space-y-3">
+                    <div class="bg-slate-950 p-6 rounded-2xl border border-white/10 shadow-xl">
+                        <h3 class="font-display text-2xl tracking-wide text-brand-cream uppercase mb-4 flex items-center justify-between">
+                            <span>Index Navigation</span>
+                            <i data-lucide="list-ordered" class="w-5 h-5 text-brand-accent"></i>
+                        </h3>
+                        <div class="space-y-2">
+                            <a href="#hero" class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-300 hover:text-white transition-all border border-white/5">
+                                <span class="text-sm font-medium">01. Hero &amp; Introduction</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
+                            </a>
+                            <a href="#about" class="flex items-center justify-between p-3 rounded-xl bg-brand-accent/20 border border-brand-accent/40 text-white transition-all">
+                                <span class="text-sm font-bold flex items-center space-x-2">
+                                    <span class="w-2 h-2 rounded-full bg-brand-accent"></span>
+                                    <span>02. About Mochammad Haidar</span>
+                                </span>
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-brand-accent"></i>
+                            </a>
+                            <a href="#experience" class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-300 hover:text-white transition-all border border-white/5">
+                                <span class="text-sm font-medium">03. Education &amp; Work Experience</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
+                            </a>
+                            <a href="#toolkit" class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-300 hover:text-white transition-all border border-white/5">
+                                <span class="text-sm font-medium">04. Creative Toolkit &amp; Software</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
+                            </a>
+                            <a href="#works" class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-300 hover:text-white transition-all border border-white/5">
+                                <span class="text-sm font-medium">05. Selected Project Showcase</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
+                            </a>
+                            <a href="#contact" class="flex items-center justify-between p-3 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-300 hover:text-white transition-all border border-white/5">
+                                <span class="text-sm font-medium">06. Contact &amp; Collaboration</span>
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side Detailed About Me Content -->
+                <div class="lg:col-span-7 bg-slate-950/70 p-6 sm:p-8 rounded-2xl border border-white/10 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-block px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-mono font-bold mb-4 border border-amber-500/20">
+                            PERSONAL BIOGRAPHY
+                        </div>
+
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-4">
+                            "Hi, I'm <span class="text-brand-cream underline decoration-brand-accent decoration-2 underline-offset-4">Mochammad Haidar Fahriansyah</span>!"
+                        </h3>
+
+                        <div class="space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed font-light">
+                            <p>
+                                Saya adalah seorang visual creator yang memiliki passion besar dalam dunia <strong class="text-white font-semibold">3D Modeling, UI/UX Design, Motion Graphics, dan Video Editing</strong>. Perjalanan saya dimulai dari bangku multimedia di <span class="text-brand-amber font-medium">SMKN 10 Surabaya</span> hingga melanjutkan jenjang pendidikan di <span class="text-indigo-300 font-medium">Institut Teknologi Sepuluh Nopember (ITS)</span>.
+                            </p>
+                            <p>
+                                Berfokus pada penciptaan aset visual berkualitas tinggi—mulai dari pembuatan karakter 3D bergaya khas, pemodelan objek fantasi &amp; arsitektur isometrik, hingga perancangan antarmuka aplikasi mobile yang intuitif dan menarik.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight Focus Pills -->
+                    <div class="mt-8 pt-6 border-t border-white/10">
+                        <div class="text-xs font-mono text-brand-muted uppercase mb-3">Core Creative Pillars</div>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                            <div class="bg-slate-900 p-3 rounded-xl border border-white/5 text-center">
+                                <i data-lucide="box" class="w-5 h-5 text-brand-accent mx-auto mb-1"></i>
+                                <span class="text-xs font-bold text-white block">3D Art</span>
+                            </div>
+                            <div class="bg-slate-900 p-3 rounded-xl border border-white/5 text-center">
+                                <i data-lucide="smartphone" class="w-5 h-5 text-amber-400 mx-auto mb-1"></i>
+                                <span class="text-xs font-bold text-white block">UI/UX</span>
+                            </div>
+                            <div class="bg-slate-900 p-3 rounded-xl border border-white/5 text-center">
+                                <i data-lucide="clapperboard" class="w-5 h-5 text-emerald-400 mx-auto mb-1"></i>
+                                <span class="text-xs font-bold text-white block">Motion FX</span>
+                            </div>
+                            <div class="bg-slate-900 p-3 rounded-xl border border-white/5 text-center">
+                                <i data-lucide="palette" class="w-5 h-5 text-purple-400 mx-auto mb-1"></i>
+                                <span class="text-xs font-bold text-white block">Visual Arts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 03: EDUCATION & WORK EXPERIENCE -->
+    <section id="experience" class="py-20 bg-brand-dark relative border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="flex items-center space-x-3 mb-12">
+                <span class="font-mono text-3xl font-extrabold text-brand-accent">03</span>
+                <div class="h-4 w-px bg-slate-700"></div>
+                <span class="text-xs font-bold font-mono tracking-widest text-brand-muted uppercase">Background History</span>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+
+                <!-- EDUCATION COLUMN -->
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400">
+                            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-2xl text-white tracking-wide uppercase">Education Journey</h3>
+                            <p class="text-xs text-brand-muted">Riwayat Pendidikan Akademik</p>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-6 border-l-2 border-slate-800 space-y-8">
+
+                        <!-- Item 1: ITS -->
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-brand-accent border-4 border-brand-dark shadow-md group-hover:scale-125 transition-transform"></div>
+                            <div class="bg-slate-900/80 p-5 rounded-2xl border border-white/10 hover:border-brand-accent/50 transition-all">
+                                <div class="flex justify-between items-start mb-2 gap-2">
+                                    <h4 class="font-bold text-white text-base">Institut Teknologi Sepuluh Nopember (ITS)</h4>
+                                    <span class="px-2.5 py-0.5 rounded-full bg-brand-accent/20 text-indigo-200 text-xs font-mono font-semibold whitespace-nowrap">PKL / Magang</span>
+                                </div>
+                                <p class="text-xs text-brand-amber font-semibold mb-2">Perguruan Tinggi Negeri — Surabaya</p>
+                                <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                                    Melanjutkan studi untuk memperdalam kemampuan desain visual, teknologi interaktif, serta rekayasa sistem kreatif digital.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2: SMKN 10 Surabaya -->
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-amber-400 border-4 border-brand-dark shadow-md group-hover:scale-125 transition-transform"></div>
+                            <div class="bg-slate-900/80 p-5 rounded-2xl border border-white/10 hover:border-amber-400/50 transition-all">
+                                <div class="flex justify-between items-start mb-2 gap-2">
+                                    <h4 class="font-bold text-white text-base">SMKN 10 Surabaya</h4>
+                                    <span class="px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-400 text-xs font-mono font-semibold whitespace-nowrap">Lulusan Utama</span>
+                                </div>
+                                <p class="text-xs text-amber-300 font-semibold mb-2">Jurusan Multimedia / DKV (Desain Komunikasi Visual)</p>
+                                <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                                    Fokus kompetensi pada penguasaan 3D Modeling (Blender), UI/UX Design, Motion Graphics (After Effects), Video Editing, dan dasar-dasar karya seni sketsa.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Item 3: SMP Muhammadiyah 4 -->
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-600 border-4 border-brand-dark shadow-md group-hover:scale-125 transition-transform"></div>
+                            <div class="bg-slate-900/40 p-4 rounded-xl border border-white/5">
+                                <h4 class="font-bold text-slate-200 text-sm">SMP Sunan Bonang</h4>
+                                <p class="text-xs text-slate-400">Pendidikan Menengah Pertama</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 4: SD Muhammadiyah 11 -->
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-700 border-4 border-brand-dark shadow-md group-hover:scale-125 transition-transform"></div>
+                            <div class="bg-slate-900/40 p-4 rounded-xl border border-white/5">
+                                <h4 class="font-bold text-slate-300 text-sm">SD Penjaringan Sari II</h4>
+                                <p class="text-xs text-slate-400">Pendidikan Dasar</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- WORK / INTERNSHIP EXPERIENCE COLUMN -->
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
+                            <i data-lucide="briefcase" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-2xl text-white tracking-wide uppercase">Work &amp; Internship</h3>
+                            <p class="text-xs text-brand-muted">Pengalaman Kerja Industri &amp; PKL</p>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-6 border-l-2 border-slate-800 space-y-8">
+
+                        <!-- Internship Card -->
+                        <div class="relative group">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-emerald-400 border-4 border-brand-dark shadow-md group-hover:scale-125 transition-transform"></div>
+                            <div class="bg-slate-900/90 p-6 rounded-2xl border border-white/10 hover:border-emerald-500/50 transition-all shadow-xl">
+                                <div class="flex flex-wrap justify-between items-start gap-2 mb-2">
+                                    <div>
+                                        <h4 class="font-bold text-white text-lg">Creative Agency &amp; Studio PKL</h4>
+                                        <p class="text-xs text-emerald-400 font-semibold">Magang Industri / Praktik Kerja Lapangan (CREABIZ)</p>
+                                    </div>
+                                    <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-mono font-bold">
+                                        PENGALAMAN MAGANG
+                                    </span>
+                                </div>
+
+                                <ul class="space-y-2.5 text-slate-300 text-xs sm:text-sm mt-4">
+                                    <li class="flex items-start space-x-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                                        <span>Merancang aset visual promosi dan branding digital untuk berbagai kampanye media sosial media agensi.</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                                        <span>Membuat animasi logo (motion graphics) dan bumper video menggunakan Adobe After Effects.</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                                        <span>Mengembangkan prototipe desain antarmuka aplikasi mobile &amp; landing page di Figma.</span>
+                                    </li>
+                                    <li class="flex items-start space-x-2">
+                                        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                                        <span>Membuat aset 3D props dan model sederhana untuk kebutuhan elemen visual grafis interaktif.</span>
+                                    </li>
+                                </ul>
+
+                                <div class="mt-5 pt-4 border-t border-white/10 flex flex-wrap gap-2">
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-800 text-[11px] font-mono text-slate-300">#MotionGraphics</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-800 text-[11px] font-mono text-slate-300">#UIUXDesign</span>
+                                    <span class="px-2.5 py-1 rounded-md bg-slate-800 text-[11px] font-mono text-slate-300">#3DAssetCreation</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 04: CREATIVE TOOLKIT & SKILLS -->
+    <section id="toolkit" class="py-20 bg-slate-900 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="flex items-center space-x-3 mb-10">
+                <span class="font-mono text-3xl font-extrabold text-brand-accent">04</span>
+                <div class="h-4 w-px bg-slate-700"></div>
+                <span class="text-xs font-bold font-mono tracking-widest text-brand-muted uppercase">Software &amp; Creative Toolkit</span>
+            </div>
+
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="font-display text-4xl sm:text-5xl text-white tracking-wide uppercase">CREATIVE TOOLKIT</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-2">
+                    Kombinasi perangkat lunak dan keahlian teknis yang digunakan untuk mengeksekusi ide visual dari konsep hingga hasil akhir.
+                </p>
+            </div>
+
+            <!-- Software Toolkit Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+
+                <!-- Tool 1: Figma -->
+                <div class="bg-slate-950 p-6 rounded-2xl border border-white/10 hover:border-brand-accent transition-all duration-300 group hover:-translate-y-1">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform">
+                            <i data-lucide="figma" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-300 text-[10px] font-mono font-bold">UI/UX APP</span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Figma</h3>
+                    <p class="text-xs text-brand-muted mt-1 leading-relaxed">
+                        Desain antarmuka aplikasi mobile, wireframing, pembuatan sistem komponen, dan prototipe interaktif.
+                    </p>
+                </div>
+
+                <!-- Tool 2: Blender 3D -->
+                <div class="bg-slate-950 p-6 rounded-2xl border border-white/10 hover:border-amber-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform">
+                            <i data-lucide="box" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 text-[10px] font-mono font-bold">3D MODELING</span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Blender 3D</h3>
+                    <p class="text-xs text-brand-muted mt-1 leading-relaxed">
+                        Pembuatan karakter 3D (Chibi/Stylized), modeling senjata/props, bangunan isometrik, UV unwrapping &amp; lighting rendering.
+                    </p>
+                </div>
+
+                <!-- Tool 3: After Effects -->
+                <div class="bg-slate-950 p-6 rounded-2xl border border-white/10 hover:border-indigo-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 group-hover:scale-110 transition-transform">
+                            <i data-lucide="video" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 text-[10px] font-mono font-bold">MOTION &amp; VFX</span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Adobe After Effects</h3>
+                    <p class="text-xs text-brand-muted mt-1 leading-relaxed">
+                        Animasi logo neon saber effect, transisi video dinamis, kinetic typography, dan efek visual motion.
+                    </p>
+                </div>
+
+                <!-- Tool 4: Illustrator & Photoshop -->
+                <div class="bg-slate-950 p-6 rounded-2xl border border-white/10 hover:border-emerald-500 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
+                            <i data-lucide="palette" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-mono font-bold">VECTOR &amp; ART</span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Illustrator &amp; Graphic Apps</h3>
+                    <p class="text-xs text-brand-muted mt-1 leading-relaxed">
+                        Desain ikon grafis, gambar vektor, studi sketsa manual, serta persiapan aset ilustrasi digital.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Detailed Skill Competencies -->
+            <div class="bg-slate-950/80 p-6 sm:p-8 rounded-2xl border border-white/10">
+                <h3 class="font-serif text-xl font-bold text-white mb-6">Visual Competency Matrix</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold mb-2">
+                            <span class="text-slate-200">3D Character &amp; Asset Modeling (Blender)</span>
+                            <span class="text-indigo-300 font-mono">90%</span>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-brand-accent to-indigo-400 rounded-full w-[90%]"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold mb-2">
+                            <span class="text-slate-200">Mobile UI/UX Prototyping (Figma)</span>
+                            <span class="text-amber-400 font-mono">88%</span>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-amber-400 to-amber-200 rounded-full w-[88%]"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold mb-2">
+                            <span class="text-slate-200">Motion Graphics &amp; Saber Neon Effects</span>
+                            <span class="text-emerald-400 font-mono">85%</span>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-emerald-400 to-teal-300 rounded-full w-[85%]"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-semibold mb-2">
+                            <span class="text-slate-200">Traditional Sketching &amp; Shape Studies</span>
+                            <span class="text-purple-400 font-mono">82%</span>
+                        </div>
+                        <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-purple-400 to-pink-400 rounded-full w-[82%]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 05: SELECTED WORKS / PROJECT SHOWCASE -->
+    <section id="works" class="py-20 bg-brand-dark border-b border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="flex items-center space-x-3 mb-10">
+                <span class="font-mono text-3xl font-extrabold text-brand-accent">05</span>
+                <div class="h-4 w-px bg-slate-700"></div>
+                <span class="text-xs font-bold font-mono tracking-widest text-brand-muted uppercase">Portfolio Showcase</span>
+            </div>
+
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+                <div>
+                    <h2 class="font-display text-4xl sm:text-6xl text-white tracking-wide uppercase">MY WORK INCLUDES</h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-2">
+                        Kumpulan proyek portofolio 3D modeling, desain antarmuka aplikasi, motion graphics, branding logo, dan sketsa visual.
+                    </p>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="flex flex-wrap gap-2 bg-slate-900 p-1.5 rounded-2xl border border-white/10 self-start md:self-auto">
+                    <button class="filter-btn px-4 py-2 rounded-xl text-xs font-bold transition-all bg-brand-accent text-white" data-filter="all">
+                        All Projects
+                    </button>
+                    <button class="filter-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition-all" data-filter="3d">
+                        3D Modeling
+                    </button>
+                    <button class="filter-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition-all" data-filter="uiux">
+                        UI/UX Mobile
+                    </button>
+                    <button class="filter-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition-all" data-filter="motion">
+                        Motion FX
+                    </button>
+                    <button class="filter-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition-all" data-filter="branding">
+                        Branding
+                    </button>
+                    <button class="filter-btn px-4 py-2 rounded-xl text-xs font-bold text-slate-400 hover:text-white transition-all" data-filter="sketch">
+                        Sketches
+                    </button>
+                </div>
+            </div>
+
+            <!-- Project Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+
+                <!-- Project 1: 3D Doraemon Character -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-accent/60 transition-all duration-300 shadow-xl flex flex-col" data-category="3d">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-sky-950 via-slate-900 to-indigo-950 flex items-center justify-center relative">
+                            <img src="assets/img/doraemon.png"
+                                 alt="Stylized 3D Character (Chibi Doraemon)"
+                                 loading="lazy"
+                                 class="h-full w-auto object-contain drop-shadow-[0_10px_25px_rgba(56,189,248,0.35)] group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/30 text-[10px] font-mono font-bold">
+                                BLENDER 3D
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>CHARACTER DESIGN</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-brand-accent transition-colors">
+                                Stylized 3D Character (Chibi Doraemon)
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Modeling karakter 3D berbahan dasar mesh organik di Blender, lengkap dengan rigging dasar, pencahayaan studio, dan material shader.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-brand-accent text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Stylized 3D Character (Chibi Doraemon)"
+                                data-category="3D Character Modeling"
+                                data-tools="Blender 3D, Cycles Render"
+                                data-desc="Proyek pemodelan karakter 3D bergaya ikonik Doraemon dengan bentuk proporsi chibi modern. Dibuat menggunakan teknik polygon modeling di Blender, pengaturan material glossy dan matte, serta pencahayaan 3-point lighting studio.">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: 3D Sword Asset -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-accent/60 transition-all duration-300 shadow-xl flex flex-col" data-category="3d">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-amber-950 via-slate-900 to-red-950 flex items-center justify-center relative">
+                            <img src="assets/img/3d-pedang.png"
+                                 alt="Fantasy Sword 3D Weapon Prop"
+                                 loading="lazy"
+                                 class="h-full w-auto object-contain drop-shadow-[0_10px_25px_rgba(245,158,11,0.35)] group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30 text-[10px] font-mono font-bold">
+                                BLENDER 3D
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>3D ASSET MODELING</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-amber-400 transition-colors">
+                                Fantasy Sword 3D Weapon Prop
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Pemodelan aset senjata pedang fantasi bergaya low-to-mid poly lengkap dengan ukiran metallic &amp; emission shader.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-amber-500 text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Fantasy Sword 3D Weapon Prop"
+                                data-category="3D Asset Design"
+                                data-tools="Blender 3D, Substance Painter Concept"
+                                data-desc="Model pedang fantasi 3D interaktif yang dirancang untuk kebutuhan game asset. Memiliki detail hilt, balutan grip kulit, dan ornamen pedang dengan efek cahaya mengkilap (glow emission shader).">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3: 3D Isometric Food Kiosk -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-accent/60 transition-all duration-300 shadow-xl flex flex-col" data-category="3d">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-emerald-950 via-slate-900 to-teal-950 flex items-center justify-center relative">
+                            <img src="assets/img/gerobak.png"
+                                 alt="Isometric Street Food Kiosk"
+                                 loading="lazy"
+                                 class="h-full w-auto object-contain drop-shadow-[0_10px_25px_rgba(52,211,153,0.35)] group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[10px] font-mono font-bold">
+                                ISOMETRIC 3D
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>ENVIRONMENT DESIGN</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-emerald-400 transition-colors">
+                                Isometric Street Food Kiosk
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Desain miniatur kios kedai makanan 3D perspektif isometrik dengan detail gerobak, lampu gantung, dan ornamen unik.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-emerald-500 text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Isometric Street Food Kiosk"
+                                data-category="Isometric Environment 3D"
+                                data-tools="Blender 3D, Eevee Engine"
+                                data-desc="Karya pemodelan ruang dan bangunan miniatur 3D isometrik bertema kedai kuliner lokal. Menyoroti pencahayaan hangat malam hari, penataan objek miniatur yang detail, serta komposisi warna yang cozy.">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4: Mobile App UI Prototype -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-accent/60 transition-all duration-300 shadow-xl flex flex-col" data-category="uiux">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-purple-950 via-slate-900 to-pink-950 flex items-center justify-center relative">
+                            <img src="assets/img/figma-makanan.png"
+                                 alt="Mobile Culinary &amp; Order App UI"
+                                 loading="lazy"
+                                 class="h-full w-auto object-contain drop-shadow-[0_10px_25px_rgba(192,132,252,0.35)] group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30 text-[10px] font-mono font-bold">
+                                FIGMA PROTOTYPE
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>UI/UX DESIGN</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-purple-400 transition-colors">
+                                Mobile Culinary &amp; Order App UI
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Desain antarmuka aplikasi pemesanan kuliner mobile dengan navigasi modern, kartu produk bersih, dan alur checkout mudah.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-purple-500 text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Mobile Culinary & Order App UI"
+                                data-category="UI/UX Mobile App Design"
+                                data-tools="Figma, Auto-Layout, Smart Animate"
+                                data-desc="Prototipe aplikasi mobile komprehensif yang dirancang di Figma. Mencakup alur user journey dari Splash Screen, Home Discovery, Detail Menu Kuliner, Keranjang Belanja, hingga Konfirmasi Pembayaran.">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 5: Motion Graphic Saber Neon Effect -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-accent/60 transition-all duration-300 shadow-xl flex flex-col" data-category="motion">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-blue-950 flex items-center justify-center relative">
+                            <img src="assets/img/logo-kopi.png"
+                                 alt="Neon Saber Effect Logo Animation"
+                                 loading="lazy"
+                                 class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 text-[10px] font-mono font-bold">
+                                AFTER EFFECTS
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>MOTION GRAPHICS</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-indigo-400 transition-colors">
+                                Neon Saber Effect Logo Animation
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Animasi intro logo berenergi tinggi memanfaatkan Saber Plugin dan mask tracing effect di Adobe After Effects.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-indigo-500 text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Neon Saber Effect Logo Animation"
+                                data-category="Motion FX & Animation"
+                                data-tools="Adobe After Effects, Saber Plugin, Premiere Pro"
+                                data-desc="Proyek motion graphic intro dengan efek garis neon menyala yang membentuk logo secara dinamis. Dilengkapi dengan sound design synthesizer dan transisi kamera yang fluid.">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 6: Manual Sketch & Object Study -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-brand-accent/60 transition-all duration-300 shadow-xl flex flex-col" data-category="sketch">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-stone-900 via-slate-900 to-zinc-950 flex items-center justify-center relative">
+                            <img src="assets/img/opening.png"
+                                 alt="Opening Film Sekolah"
+                                 loading="lazy"
+                                 class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-stone-500/20 text-stone-300 border border-stone-500/30 text-[10px] font-mono font-bold">
+                                AFTER EFFECT
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>VISUAL ARTS</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-stone-300 transition-colors">
+                                Traditional Sketch &amp; Object Lighting Study
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Gambar bentuk manual dengan pensil &amp; arang untuk pemahaman gelap-terang (shading), perspektif, dan anatomi dasar.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-stone-400 hover:text-slate-950 text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Traditional Sketch & Object Lighting Study"
+                                data-category="Art & Design Foundations"
+                                data-tools="Graphite Pencils, Charcoal, Sketchbook"
+                                data-desc="Studi dasar seni rupa berupa sketsa manual objek geometri dan bentuk produk. Melatih kepekaan terhadap gradasi bayangan, pantulan cahaya, dan garis presisi sebelum mentranslasikannya ke dalam model 3D digital.">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                                <!-- Project 7: Nirmana Buah (2D Design Study) -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-fuchsia-400/60 transition-all duration-300 shadow-xl flex flex-col" data-category="sketch">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-slate-900 via-slate-900 to-fuchsia-950 relative">
+                            <img src="assets/img/nirmana-buah.jpeg"
+                                 alt="Nirmana Buah — studi bentuk dan gelap terang"
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-fuchsia-600 text-white border border-fuchsia-300/50 text-[10px] font-mono font-bold shadow-lg">
+                                NIRMANA
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>2D DESIGN STUDY</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-fuchsia-400 transition-colors">
+                                Nirmana Buah — Bentuk &amp; Gelap Terang
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Studi nirmana dua dimensi: komposisi buah, gradasi gelap-terang, dan tekstur arsir pensil.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-fuchsia-500 text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Nirmana Buah — Bentuk & Gelap Terang"
+                                data-category="Nirmana 2D / Still Life"
+                                data-tools="Pensil 2B, Pensil Warna, Kertas"
+                                data-desc="Latihan dasar nirmana dua dimensi dengan buah sebagai subjek utama. Fokus pada penyusunan komposisi, pengolahan gelap-terang melalui arsir pensil, serta aksen warna pada satu objek agar titik perhatian lebih menonjol. Elemen kain di latar belakang melatih kepekaan terhadap lipatan, tekstur, dan kedalaman ruang.">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 8: Nirmana Titik (Point & Line Composition) -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/60 transition-all duration-300 shadow-xl flex flex-col" data-category="sketch">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950 relative">
+                            <img src="assets/img/nirmana-titik.jpeg"
+                                 alt="Nirmana Titik — komposisi titik dan garis"
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-cyan-700 text-white border border-cyan-300/50 text-[10px] font-mono font-bold shadow-lg">
+                                NIRMANA
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>POINT &amp; LINE STUDY</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-cyan-400 transition-colors">
+                                Nirmana Titik — Komposisi Titik &amp; Garis
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Empat panel eksplorasi titik dan garis: irama, kepadatan, kontras, dan ruang negatif.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-cyan-500 text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Nirmana Titik — Komposisi Titik &amp; Garis"
+                                data-category="Nirmana 2D / Point &amp; Line"
+                                data-tools="Drawing Pen, Pensil, Kertas"
+                                data-desc="Eksplorasi elemen dasar desain berupa titik dan garis ke dalam empat komposisi. Setiap panel mengolah kepadatan, irama, dan kontras untuk membentuk kesan ruang — mulai dari gumpalan awan, pusaran galaksi, hingga alur titik yang membelah bidang. Latihan ini menjadi fondasi sebelum berkarya digital.">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 9: Nusantara Coffee (Logo & Brand Identity) -->
+                <div class="project-card group bg-slate-900 rounded-2xl overflow-hidden border border-white/10 hover:border-emerald-400/60 transition-all duration-300 shadow-xl flex flex-col" data-category="branding">
+                    <div class="relative overflow-hidden aspect-video bg-slate-950">
+                        <div class="w-full h-full bg-gradient-to-br from-emerald-950 via-slate-900 to-amber-950 relative">
+                            <img src="assets/img/nusantara-coffee-crop.png"
+                                 alt="Logo Nusantara Coffee"
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="w-full h-full object-contain bg-white p-4 group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-700 text-white border border-emerald-300/50 text-[10px] font-mono font-bold shadow-lg">
+                                BRANDING
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center text-xs font-mono text-brand-muted mb-2">
+                                <span>BRAND IDENTITY</span>
+                                <span>2026</span>
+                            </div>
+                            <h3 class="font-bold text-white text-xl group-hover:text-emerald-400 transition-colors">
+                                Nusantara Coffee — Logo &amp; Brand Identity
+                            </h3>
+                            <p class="text-xs text-slate-300 mt-2 line-clamp-2">
+                                Identitas visual kedai kopi lokal: wordmark, ilustrasi biji kopi, dan palet natural.
+                            </p>
+                        </div>
+                        <button class="open-modal-btn mt-6 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-emerald-500 text-white font-semibold text-xs transition-all flex items-center justify-center space-x-2"
+                                data-title="Nusantara Coffee — Logo &amp; Brand Identity"
+                                data-category="Logo Design / Branding"
+                                data-tools="Adobe Illustrator, Desain Vektor"
+                                data-desc="Perancangan identitas visual untuk Nusantara Coffee, kedai kopi lokal yang mengangkat biji kopi Indonesia. Logo menggabungkan wordmark Nusantara dan Coffee dengan ilustrasi biji kopi yang tumbuh menjadi daun — melambangkan pertumbuhan, kesegaran, dan kedekatan dengan alam. Palet cokelat dan hijau menghadirkan kesan hangat serta natural, cocok untuk aplikasi kemasan, signage, dan media sosial.">
+                            <span>View Project Details</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECT DETAIL MODAL / LIGHTBOX -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md transition-all duration-300" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-slate-900 border border-white/15 rounded-3xl max-w-2xl w-full p-6 sm:p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto custom-scrollbar">
+            <!-- Close Button -->
+            <button id="close-modal" class="absolute top-5 right-5 p-2 rounded-full bg-slate-800 text-slate-400 hover:text-white hover:bg-slate-700 transition-all" aria-label="Close project details">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Preview Image -->
+            <img id="modal-image" src="" alt="" loading="lazy" decoding="async"
+                 class="hidden w-full max-h-[45vh] object-contain rounded-2xl border border-white/10 bg-slate-950 mb-5">
+
+            <span id="modal-category" class="px-3 py-1 rounded-full bg-brand-accent/20 text-indigo-200 text-xs font-mono font-bold border border-brand-accent/30 inline-block mb-3">
+                CATEGORY
+            </span>
+
+            <h3 id="modal-title" class="font-bold text-2xl sm:text-3xl text-white mb-2">Project Title</h3>
+
+            <div class="flex items-center space-x-2 text-xs text-brand-muted font-mono mb-6">
+                <span>TOOLS:</span>
+                <span id="modal-tools" class="text-amber-400 font-semibold">Blender 3D</span>
+            </div>
+
+            <div class="bg-slate-950 p-4 rounded-xl border border-white/5 mb-6 text-slate-300 text-sm leading-relaxed" id="modal-desc">
+                Project description goes here...
+            </div>
+
+            <div class="flex justify-end space-x-3 pt-4 border-t border-white/10">
+                <button id="close-modal-btn" class="px-5 py-2.5 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold hover:bg-slate-700 transition-all">
+                    Close Window
+                </button>
+                <a href="#contact" id="modal-cta" class="px-5 py-2.5 rounded-xl bg-brand-accent text-white text-xs font-bold hover:opacity-90 transition-all flex items-center space-x-2">
+                    <span>Discuss Similar Project</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 06: CONTACT & FOOTER -->
+    <section id="contact" class="py-20 bg-slate-950 border-t border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Section Header -->
+            <div class="flex items-center space-x-3 mb-10">
+                <span class="font-mono text-3xl font-extrabold text-brand-accent">06</span>
+                <div class="h-4 w-px bg-slate-700"></div>
+                <span class="text-xs font-bold font-mono tracking-widest text-brand-muted uppercase">Get In Touch</span>
+            </div>
+
+            <!-- Big Editorial Call Out Box -->
+            <div class="bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950/60 p-8 sm:p-12 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden">
+                <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-brand-accent/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+
+                    <div class="lg:col-span-7 space-y-6">
+                        <span class="font-serif italic text-brand-amber text-lg">Have a project in mind?</span>
+                        <h2 class="font-display text-4xl sm:text-6xl text-white tracking-wide uppercase leading-tight">
+                            LET'S WORK <br>
+                            <span class="text-brand-cream">TOGETHER</span>
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light max-w-xl">
+                            Saya terbuka untuk kolaborasi proyek 3D modeling, perancangan UI/UX aplikasi mobile, pembuatan motion graphic visual, maupun peluang kerja/freelance.
+                        </p>
+
+                        <!-- Direct Email & Copy Button -->
+                        <div class="flex flex-wrap items-center gap-3 pt-2">
+                            <div class="bg-slate-950 px-4 py-3 rounded-xl border border-white/10 flex items-center space-x-3 font-mono text-xs sm:text-sm text-slate-200">
+                                <i data-lucide="mail" class="w-4 h-4 text-brand-accent"></i>
+                                <span id="email-text" class="select-all">haidar.fahriansyah@gmail.com</span>
+                            </div>
+                            <button id="copy-email-btn" class="px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold transition-all flex items-center space-x-2">
+                                <i data-lucide="copy" class="w-4 h-4"></i>
+                                <span>Copy Email</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Interactive Contact Form -->
+                    <div class="lg:col-span-5 bg-slate-950 p-6 rounded-2xl border border-white/10">
+                        <form id="contact-form" class="space-y-4">
+                            <div>
+                                <label for="contact-name" class="block text-xs font-mono text-brand-muted mb-1">YOUR NAME</label>
+                                <input id="contact-name" name="name" type="text" required placeholder="John Doe" class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-accent transition-colors">
+                            </div>
+                            <div>
+                                <label for="contact-email" class="block text-xs font-mono text-brand-muted mb-1">YOUR EMAIL</label>
+                                <input id="contact-email" name="email" type="email" required placeholder="john@example.com" class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-accent transition-colors">
+                            </div>
+                            <div>
+                                <label for="contact-message" class="block text-xs font-mono text-brand-muted mb-1">MESSAGE / PROJECT DETAILS</label>
+                                <textarea id="contact-message" name="message" rows="3" required placeholder="Halo Haidar, saya tertarik berdiskusi tentang..." class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-accent transition-colors"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3 rounded-xl bg-brand-cream text-brand-dark hover:bg-white font-bold text-xs uppercase tracking-wider transition-all shadow-lg flex items-center justify-center space-x-2">
+                                <span>Send Direct Message</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Social Links & Bottom Footer Bar -->
+            <div class="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-mono text-slate-400">
+                <div>
+                    © 2026 Mochammad Haidar Fahriansyah — SMKN 10 &amp; ITS Surabaya.
+                </div>
+
+                <!-- Social Pills -->
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="hover:text-brand-accent transition-colors flex items-center space-x-1">
+                        <i data-lucide="instagram" class="w-4 h-4"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-brand-accent transition-colors flex items-center space-x-1">
+                        <i data-lucide="linkedin" class="w-4 h-4"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="hover:text-brand-accent transition-colors flex items-center space-x-1">
+                        <i data-lucide="dribbble" class="w-4 h-4"></i>
+                        <span>Behance</span>
+                    </a>
+                    <a href="https://github.com/USERNAME" target="_blank" rel="noopener noreferrer" class="hover:text-brand-accent transition-colors flex items-center space-x-1">
+                        <i data-lucide="github" class="w-4 h-4"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    </main>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Toast Notification Helper
+        const toast = document.getElementById('toast');
+        const toastMsg = document.getElementById('toast-message');
+        let toastTimer;
+        function showToast(message) {
+            toastMsg.innerText = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            const isOpen = mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Copy Email to Clipboard
+        document.getElementById('copy-email-btn').addEventListener('click', async () => {
+            const emailText = document.getElementById('email-text').innerText.trim();
+            try {
+                await navigator.clipboard.writeText(emailText);
+            } catch (err) {
+                const tempInput = document.createElement('input');
+                tempInput.value = emailText;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+            }
+            showToast('Email address copied to clipboard!');
+        });
+
+        // Portfolio Projects Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-brand-accent', 'text-white');
+                    b.classList.add('text-slate-400');
+                });
+                btn.classList.add('bg-brand-accent', 'text-white');
+                btn.classList.remove('text-slate-400');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filterValue === 'all' || filterValue === category) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Project Detail Modal Logic
+        const modal = document.getElementById('project-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalCategory = document.getElementById('modal-category');
+        const modalTools = document.getElementById('modal-tools');
+        const modalDesc = document.getElementById('modal-desc');
+
+        const modalImage = document.getElementById('modal-image');
+        let lastFocused = null;
+
+        function openModal(btn) {
+            lastFocused = document.activeElement;
+            modalTitle.innerText = btn.getAttribute('data-title');
+            modalCategory.innerText = btn.getAttribute('data-category');
+            modalTools.innerText = btn.getAttribute('data-tools');
+            modalDesc.innerText = btn.getAttribute('data-desc');
+
+            const cardImg = btn.closest('.project-card')?.querySelector('img');
+            if (cardImg && cardImg.getAttribute('src')) {
+                modalImage.src = cardImg.getAttribute('src');
+                modalImage.alt = btn.getAttribute('data-title') || '';
+                modalImage.classList.remove('hidden');
+            } else {
+                modalImage.removeAttribute('src');
+                modalImage.classList.add('hidden');
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            document.getElementById('close-modal').focus();
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+            if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+        }
+
+        document.querySelectorAll('.open-modal-btn').forEach(btn => {
+            btn.addEventListener('click', () => openModal(btn));
+        });
+
+        document.getElementById('close-modal').addEventListener('click', closeModal);
+        document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+
+        // Close modal on backdrop click
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        // Close modal (and mobile menu) with Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+        });
+
+        // Close modal when CTA is clicked
+        document.getElementById('modal-cta').addEventListener('click', closeModal);
+
+        // Interactive Contact Form Handling
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            showToast('Thank you! Your message has been sent successfully.');
+            e.target.reset();
+        });
+
+        // Navbar shadow on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('shadow-2xl', window.scrollY > 10);
+        }, { passive: true });
+    </script>
+</body>
+</html>
